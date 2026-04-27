@@ -1,0 +1,45 @@
+# Dependencies — scoped to every microservice folder
+**/node_modules/
+**/.nvs/
+**/package-lock.json
+**/yarn.lock
+**/pnpm-lock.yaml
+
+# Build outputs
+**/dist/
+**/build/
+**/*.tsbuildinfo
+
+# Environment variables
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs
+**/logs/
+**/*.log
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+**/coverage/
+**/.nyc_output/
+
+# Generated files
+**/generated/
+**/*.gen.ts
+
+# Debug / tooling
+.node-version
